@@ -22,11 +22,11 @@ Finora is a fintech learning platform designed to help students and beginners un
 finora-fintech-platform/
 ├── www/
 │   └── index.html
-├── backend/
-│   ├── server.js
-│   ├── package.json
-│   └── package-lock.json
+├── server.js
+├── package.json
+├── package-lock.json
 └── README.md
+
 ```
 
 ## How to Run the Backend
